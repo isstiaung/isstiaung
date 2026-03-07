@@ -18,6 +18,8 @@ Previously: Amazon, Kalaari Capital, Entrepreneur First, Climes, BeBodywise, Aam
 
 I write occasionally at **[isstiaung.me](https://isstiaung.me)** — __The blog with no purpose__ : *"a sampling of my stupidity"*.
 
+If you'd like reach out to me send me a mail at `hello` at `isstiaung.me`, here's my [linkedin](https://www.linkedin.com/in/isstiaung/)
+
 ---
 
 ### `$ tech --stack`
