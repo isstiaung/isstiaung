@@ -2,7 +2,7 @@
 
 # `> sainath_`
 
-**Building climate infrastructure. Shipping dMRV pipelines. Writing about it.**
+**Building, Reading, Writing**
 
 [![Blog](https://img.shields.io/badge/blog-isstiaung.me-181717?style=flat-square&logo=astro&logoColor=white)](https://isstiaung.me)
 [![Twitter](https://img.shields.io/badge/@sighnothere-181717?style=flat-square&logo=x&logoColor=white)](https://twitter.com/sighnothere)
