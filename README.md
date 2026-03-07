@@ -65,10 +65,8 @@ work:
   building:
     - Embedded analytics with Apache Superset
     - Supply chain systems for carbon registry audits
-  stack: Python → AWS → Next.js → PostgreSQL
 
 side:
-  - MadEyeLabs: AI-powered brand protection SaaS
   - Blog: essays on automation, POSIWID, and the future of work, life, musings
 ```
 
