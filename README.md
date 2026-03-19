@@ -13,10 +13,10 @@
 
 ### `$ whoami`
 
-Head of Tech and Product at [Equilibrium Earth](https://equilibriumearth.com) — working on digital MRV systems.
+Head of Tech and Product at [Equilibrium Earth](https://equilibriumearth.com) - working on digital MRV systems.
 Previously: Amazon, Kalaari Capital, Entrepreneur First, Climes, BeBodywise, Aamir Khan Productions, and a Freelance consultant.
 
-I write occasionally at **[isstiaung.me](https://isstiaung.me)** — __The blog with no purpose__ : *"a sampling of my stupidity"*.
+I write occasionally at **[isstiaung.me](https://isstiaung.me)** - __The blog with no purpose__ : *"a sampling of my stupidity"*.
 
 If you'd like reach out to me send me a mail at `hello` at `isstiaung.me`, here's my [linkedin](https://www.linkedin.com/in/isstiaung/)
 
@@ -25,12 +25,12 @@ If you'd like reach out to me send me a mail at `hello` at `isstiaung.me`, here'
 ### `$ tech --stack`
 
 ```text
-Languages    ██████████████████░░   Python · TypeScript · Java · JavaScript
-Frameworks   ████████████████░░░░   Next.js · React · Astro · Spring Boot
-Cloud        █████████████████░░░   AWS (S3 · EC2 · Lambda · IAM · ECS)
-Data/GIS     ██████████████░░░░░░   Google Earth Engine · PyMuPDF · Surya
-Infra        ████████████████░░░░   Cloudflare · GitHub Actions · Superset · Metabase · Serverless · CloudWatch
-DB           █████████████░░░░░░░   PostgreSQL · Redis · MySQL · MongoDB · Drizzle · Prisma
+Languages   Python · TypeScript · Java · JavaScript
+Frameworks  Next.js · React · Astro · Spring Boot
+Cloud       AWS (S3 · EC2 · Lambda · IAM · ECS)
+Data/GIS    Google Earth Engine · PyMuPDF · Surya
+Infra       Cloudflare · GitHub Actions · Superset · Metabase · Serverless · CloudWatch
+DB          PostgreSQL · Redis · MySQL · MongoDB · Drizzle · Prisma
 ```
 
 <p align="center">
