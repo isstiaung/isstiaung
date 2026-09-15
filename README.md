@@ -110,7 +110,7 @@ Reading      InoReader (RSS) · Nalanda
 
 ### `$ cat /dev/blog --selected`
 - 🧩 [The Appendix](https://isstiaung.me/blog/2026/02/24/the-appendix/) — the half of product building nobody wants to do
-- 🔧 [Intelligent Purpose](https://isstiaung.me/blog/2026/01/08/intelligent-purpose/)
+- 🔧 [Intelligent Purpose](https://isstiaung.me/blog/2026/01/08/intelligent-purpose/) — a four-part series on judgment, energy, and what's left when execution becomes cheap ([2](https://isstiaung.me/blog/2026/01/09/intelligent-purpose-2/) · [3](https://isstiaung.me/blog/2026/01/10/intelligent-purpose-3/) · [4](https://isstiaung.me/blog/2026/01/11/intelligent-purpose-4/))
 - 📚 [Learnings from the Incerto](https://isstiaung.me/blog/2018/07/31/learnings-from-reading-the-incerto/)
 - ❤️ [Love and Happiness](https://isstiaung.me/blog/2019/06/10/love-and-happiness/)
 
