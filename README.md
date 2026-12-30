@@ -116,8 +116,8 @@ Also        Chrome extensions · Claude Code mods · MCP servers
 ### `$ cat /dev/blog --selected`
 
 - 🔧 [Intelligent Purpose](https://isstiaung.me/blog/2026/01/08/intelligent-purpose/) — a five-part series on judgment, energy, and what's left when execution becomes cheap ([2](https://isstiaung.me/blog/2026/01/09/intelligent-purpose-2/) · [3](https://isstiaung.me/blog/2026/01/10/intelligent-purpose-3/) · [4](https://isstiaung.me/blog/2026/01/11/intelligent-purpose-4/) · [5, The Death of the MVP](https://isstiaung.me/blog/2026/11/13/the-death-of-the-mvp/))
-- 🧩 [The Appendix](https://isstiaung.me/blog/2026/02/24/the-appendix/) — the half of product building nobody wants to do
-- 📚 [Learnings from the Incerto](https://isstiaung.me/blog/2018/07/31/learnings-from-reading-the-incerto/)
+- 🎲 [Some thoughts on life, liberty and, risk](https://isstiaung.me/blog/2019/01/07/some-thoughts-on-life-liberty-and-risk/) — why knowing that nothing lasts makes taking risks feel liberating
+- 🧘 [let it out and let it in](https://isstiaung.me/blog/2019/09/03/let-it-out-let-it-in/) — ten days at a Vipassana course
 - ❤️ [Love and Happiness](https://isstiaung.me/blog/2019/06/10/love-and-happiness/)
 - 🔁 [Changed my mind](https://isstiaung.me/hindsight/) — old posts, and what I think now
 
